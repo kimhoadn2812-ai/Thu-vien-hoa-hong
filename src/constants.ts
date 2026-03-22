@@ -1,0 +1,130 @@
+import { Rose } from './types';
+
+export const MOCK_ROSES: Rose[] = [
+  {
+    id: '1',
+    name: 'Red Eden',
+    type: 'Climbing',
+    origin: 'Pháp',
+    height: '2.5m - 4m',
+    flowerSize: '8cm - 10cm',
+    bloomDuration: '5-7 ngày',
+    characteristics: 'Sinh trưởng mạnh mẽ, kháng bệnh tốt, màu đỏ nhung đậm.',
+    images: ['https://images.unsplash.com/photo-1558905619-171426d1c0d7?auto=format&fit=crop&q=80&w=800&h=600'],
+    description: 'Một giống hồng leo cổ điển với những bông hoa đỏ thẫm lãng mạn.',
+    fragrance: 'Hương trà nhẹ nhàng',
+    careTechnique: 'Cần giàn leo chắc chắn, cắt tỉa cành tăm sau mỗi đợt hoa để kích thích mầm mới.'
+  },
+  {
+    id: '2',
+    name: 'Juliet',
+    type: 'Shrub',
+    origin: 'Anh (David Austin)',
+    height: '0.8m - 1.2m',
+    flowerSize: '10cm - 12cm',
+    bloomDuration: '7-10 ngày',
+    characteristics: 'Màu đào, cánh hoa xếp tầng phức tạp, hương thơm nhẹ.',
+    images: ['https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800&h=600'],
+    description: 'Một trong những giống hồng cưới nổi tiếng nhất thế giới.',
+    fragrance: 'Hương trà thảo mộc thanh tao',
+    careTechnique: 'Ưa nắng trực tiếp, cần bón phân hữu cơ định kỳ 2 tuần/lần để hoa to và bền màu.'
+  },
+  {
+    id: '3',
+    name: 'Blue Storm',
+    type: 'Shrub',
+    origin: 'Nhật Bản',
+    height: '1m - 1.5m',
+    flowerSize: '7cm - 9cm',
+    bloomDuration: '4-6 ngày',
+    characteristics: 'Màu xanh tím oải hương độc đáo, sai hoa.',
+    images: ['https://images.unsplash.com/photo-1496062031456-07b8f162a322?auto=format&fit=crop&q=80&w=800&h=600'],
+    description: 'Giống hồng màu tím tuyệt đẹp đến từ Nhật Bản.',
+    fragrance: 'Hương nước hoa nồng nàn',
+    careTechnique: 'Cần thoát nước tốt, tránh đọng nước ở gốc. Cắt tỉa tạo tán tròn để cây sai hoa hơn.'
+  },
+  {
+    id: '4',
+    name: 'Mon Coeur',
+    type: 'Semi-climbing',
+    origin: 'Nhật Bản',
+    height: '1.5m - 2m',
+    flowerSize: '6cm - 8cm',
+    bloomDuration: '5-7 ngày',
+    characteristics: 'Màu hồng phấn, hoa dạng cúp, rất thơm.',
+    images: ['https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&q=80&w=800&h=600'],
+    description: 'Giống hồng tinh tế và lãng mạn với vẻ ngoài như hình trái tim.'
+  },
+  {
+    id: '5',
+    name: 'Spirit of Freedom',
+    type: 'Climbing',
+    origin: 'Anh',
+    height: '2m - 3m',
+    flowerSize: '10cm - 12cm',
+    bloomDuration: '6-8 ngày',
+    characteristics: 'Màu hồng tím nhạt, cánh hoa rất dày, hương thơm mạnh.',
+    images: ['https://images.unsplash.com/photo-1596733430284-f7437764b1a9?auto=format&fit=crop&q=80&w=800&h=600'],
+    description: 'Giống hồng leo mạnh mẽ với những bông hoa màu hồng tím tuyệt đẹp.'
+  },
+  {
+    id: '6',
+    name: 'Claude Monet',
+    type: 'Shrub',
+    origin: 'Pháp',
+    height: '1m - 1.2m',
+    flowerSize: '8cm - 10cm',
+    bloomDuration: '5-7 ngày',
+    characteristics: 'Sọc vàng và hồng, vẻ ngoài đầy tính nghệ thuật.',
+    images: ['https://images.unsplash.com/photo-1533228890825-657a890ce2c3?auto=format&fit=crop&q=80&w=800&h=600'],
+    description: 'Được đặt theo tên họa sĩ nổi tiếng, giống hồng này như một tác phẩm nghệ thuật.'
+  },
+  {
+    id: '7',
+    name: 'Masora',
+    type: 'Shrub',
+    origin: 'Nhật Bản',
+    height: '1m - 1.2m',
+    flowerSize: '8cm - 10cm',
+    bloomDuration: '5-7 ngày',
+    characteristics: 'Màu mơ, hương trái cây, chịu nhiệt tốt.',
+    images: ['https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&q=80&w=800&h=600'],
+    description: 'Giống hồng Nhật Bản phổ biến với tông màu mơ đáng yêu.'
+  },
+  {
+    id: '8',
+    name: 'Huntington Rose',
+    type: 'Shrub',
+    origin: 'Anh',
+    height: '1.2m - 1.5m',
+    flowerSize: '8cm - 10cm',
+    bloomDuration: '5-7 ngày',
+    characteristics: 'Hồng đậm, hương hồng cổ điển, rất khỏe.',
+    images: ['https://images.unsplash.com/photo-1459156212016-c812468e2115?auto=format&fit=crop&q=80&w=800&h=600'],
+    description: 'Giống hồng màu hồng đậm đáng tin cậy và xinh đẹp.'
+  },
+  {
+    id: '9',
+    name: 'Pomponella',
+    type: 'Shrub',
+    origin: 'Đức',
+    height: '0.8m - 1m',
+    flowerSize: '4cm - 5cm',
+    bloomDuration: '10-14 ngày',
+    characteristics: 'Hoa dạng chùm như quả bông, kháng bệnh cực tốt.',
+    images: ['https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&q=80&w=800&h=600'],
+    description: 'Nhỏ nhưng có võ, những bông hoa hình quả bông này giữ được rất lâu.'
+  },
+  {
+    id: '10',
+    name: 'Abraham Darby',
+    type: 'Shrub',
+    origin: 'Anh',
+    height: '1.5m - 2m',
+    flowerSize: '12cm - 15cm',
+    bloomDuration: '5-7 ngày',
+    characteristics: 'Hoa lớn, pha trộn giữa màu mơ và hồng, hương trái cây mạnh.',
+    images: ['https://images.unsplash.com/photo-1558905619-171426d1c0d7?auto=format&fit=crop&q=80&w=800&h=600'],
+    description: 'Một trong những giống hồng nổi tiếng nhất của David Austin.'
+  }
+];
